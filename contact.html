@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Created by: MD Sajjadul Islam -->
+    <!-- Modified by: MD Sajjadul Islam -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Bothnia Boats</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+
+    <header>
+        <div class="container header-content">
+
+            <a class="logo" href="index.html">
+                Bothnia Boats
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="index.html#boats">Boats</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container page-content">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Are you interested in one of our boats?
+            Complete the inquiry form below to ask questions,
+            check availability or arrange a boat viewing.
+        </p>
+
+        <div class="contact-layout">
+
+            <!-- Customer inquiry form -->
+
+            <section class="form-box">
+
+                <h2>Boat Inquiry Form</h2>
+
+                <p>Fields marked with * are required.</p>
+
+                <form action="https://httpbin.org/post" method="post">
+
+                    <!-- Customer name -->
+
+                    <label for="name">Full Name *</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your full name"
+                           minlength="2"
+                           autocomplete="name"
+                           required>
+
+                    <!-- Email address -->
+
+                    <label for="email">Email Address *</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email address"
+                           autocomplete="email"
+                           required>
+
+                    <!-- Optional phone number -->
+
+                    <label for="phone">Phone Number (optional)</label>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="Enter your phone number"
+                           autocomplete="tel">
+
+                    <!-- Boat selection -->
+
+                    <label for="boat">Boat of Interest *</label>
+
+                    <select id="boat" name="boat" required>
+
+                        <option value="">Select a boat</option>
+
+                        <option value="terhi">
+                            Terhi 475 Twin C
+                        </option>
+
+                        <option value="nordic">
+                            Nordic 520 Sport
+                        </option>
+
+                        <option value="arctic">
+                            Arctic 600 Cruiser
+                        </option>
+
+                    </select>
+
+                    <!-- Customer message -->
+
+                    <label for="message">Message *</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              minlength="10"
+                              placeholder="Write your inquiry here"
+                              required></textarea>
+
+                    <p class="form-note">
+                        Please enter at least 10 characters.
+                        This demonstration form uses HTTPBin.
+                        Please use test information only.
+                    </p>
+
+                    <!-- Submit button -->
+
+                    <button class="button" type="submit">
+                        Send Inquiry
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- Company contact information -->
+
+            <section class="contact-info">
+
+                <h2>Bothnia Boats</h2>
+
+                <h3>Our Location</h3>
+
+                <p>Kokkola, Finland</p>
+
+                <h3>Email Address</h3>
+
+                <p>
+                    <a href="mailto:sales@bothniaboats.example">
+                        sales@bothniaboats.example
+                    </a>
+                </p>
+
+                <h3>Opening Hours</h3>
+
+                <p>Monday–Friday: 09:00–17:00</p>
+
+                <p>Saturday: 10:00–14:00</p>
+
+                <p>Sunday: Closed</p>
+
+                <h3>Boat Viewing</h3>
+
+                <p>
+                    Boat viewings can be arranged by appointment
+                    during our opening hours.
+                </p>
+
+                <a href="index.html" class="back-link">
+                    &larr; Back to Home
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Bothnia Boats | Kokkola, Finland</p>
+
+        <p>
+            Email:
+            <a href="mailto:sales@bothniaboats.example">
+                sales@bothniaboats.example
+            </a>
+        </p>
+
+        <p>&copy; 2026 Bothnia Boats. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
